@@ -1,4 +1,4 @@
-import * as config from './config.json'
+import { env } from 'cloudflare:workers'; const config = { get clientId() { return env.DISCORD_CLIENT_ID }, get clientSecret() { return env.DISCORD_CLIENT_SECRET }, get redirectURL() { return env.REDIRECT_URL }, get serversToCheckRolesFor() { return [env.GUILD_ID] } }
 import { Hono } from 'hono'
 import * as jose from 'jose'
 
