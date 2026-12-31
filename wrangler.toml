@@ -1,7 +1,12 @@
 name = "discord-oidc"
 main = "worker.js"
-compatibility_date = "2022-12-24"
+compatibility_date = "2025-04-01"
 
 kv_namespaces = [
-  { binding = "KV", id = "0b9abda82acf461c8d4ecda656217e20", preview_id = "b43c22430b5240dea89cd6cc350d3946" }
+  { binding = "KV", id = "e78d4091b7904c2a936cce0c4e20c262", preview_id = "e78d4091b7904c2a936cce0c4e20c262" }
 ]
+
+
+
+
+
